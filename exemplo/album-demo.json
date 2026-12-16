@@ -1,0 +1,16 @@
+{
+  "artista": "Maré Alta",
+  "album": "Sol de Feira",
+  "genero": "mpb",
+  "clima": "ensolarado",
+  "faixas": [
+    {"titulo": "Abertura da Banca", "duracao_s": 184},
+    {"titulo": "Café com Rapadura", "duracao_s": 226},
+    {"titulo": "Engradado Azul", "duracao_s": 198},
+    {"titulo": "Feira Livre", "duracao_s": 257},
+    {"titulo": "Vinil na Sacola", "duracao_s": 213},
+    {"titulo": "Tarde de Sábado", "duracao_s": 241},
+    {"titulo": "Agulha e Sulco", "duracao_s": 176},
+    {"titulo": "Último Disco", "duracao_s": 289}
+  ]
+}
