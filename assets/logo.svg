@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 832">
+  <rect x="18" y="70" width="204" height="140" rx="8" fill="#8a5a33"/>
+  <rect x="18" y="70" width="204" height="22" fill="#a06a3c"/>
+  <rect x="18" y="150" width="204" height="22" fill="#96622f"/>
+  <rect x="52" y="26" width="112" height="112" rx="4" fill="#f7c948" transform="rotate(-3 108 82)"/>
+  <circle cx="108" cy="82" r="34" fill="#d64533"/>
+  <circle cx="108" cy="82" r="12" fill="#fff3d6"/>
+  <rect x="122" y="40" width="92" height="92" rx="4" fill="#1d7874" transform="rotate(4 168 86)"/>
+  <circle cx="168" cy="86" r="26" fill="#111827"/>
+  <circle cx="168" cy="86" r="8" fill="#f7c948"/>
+  <circle cx="188" cy="118" r="24" fill="#fdf6d8" stroke="#b45309" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="188" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#7c2d12">832</text>
+</svg>
